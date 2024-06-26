@@ -2,12 +2,12 @@ Welcome to the colleague-portal wiki!
 
 
 Contents
- Folder Structure
+ **Folder Structure**
     .github
     backend
     frontend
     -infrastructure
-Key Files
+**Key Files**
     .gitignore
     README.md
     SECURITY.md
@@ -18,13 +18,13 @@ This wiki serves as a guide to help you navigate through the repository and unde
 
 Folder Structure
 
-.github
+**.github**
 
 This folder contains GitHub-specific configurations and workflows. It includes:
 
  **dependabot.yml**: Configuration file for Dependabot, a tool that helps keep your dependencies up to date.
 
- backend
+** backend**
 
 This folder contains the backend code for the Colleague Portal. It handles the server-side logic, APIs, and database interactions.
  Code related to the login functionality
@@ -67,11 +67,14 @@ Provides a summary of timesheet data.
 tokenValidation.js
 Validates tokens for secure API access.
 
- frontend
+ **frontend**
 
 This folder contains the frontend code for the Colleague Portal. It includes the user interface components and client-side logic.
+
 App.js is the routing file 
+
 frontend/src/component
+
 AbsenceData.css
 CSS file for styling absence data components.
 
@@ -156,7 +159,7 @@ Component that displays timesheet entries of reportees, enabling managers to mon
 ReporteeTimesheet.css: S
 tylesheet defining the visual appearance and layout for the ReporteeTimesheet component.
 
- infrastructure
+** infrastructure**
 
 This folder contains infrastructure-related code, including scripts for setting up and managing cloud resources.
 
@@ -164,23 +167,23 @@ This folder contains infrastructure-related code, including scripts for setting 
 
 Key Files
 
-.gitignore
+**.gitignore**
 
 This file specifies which files and directories should be ignored by Git. It helps keep the repository clean by excluding unnecessary files from version control.
 
-README.md
+**README.md**
 
 This file provides an overview of the project, including how to set it up and use it. It is the first point of contact for anyone visiting the repository.
 
-SECURITY.md
+**SECURITY.md**
 
 This file outlines the security policies and guidelines for the project. It includes information on how to report vulnerabilities and security best practices.
 
- package.json
+** package.json**
 
 This file contains metadata about the project and its dependencies. It is used by npm (Node Package Manager) to install and manage packages.
 
-stavir API.postman_collection.json
+**stavir API.postman_collection.json**
 
 This file is a Postman collection that includes pre-configured API requests for testing and interacting with the backend API.
 
