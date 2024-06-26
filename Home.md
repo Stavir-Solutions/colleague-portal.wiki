@@ -2,11 +2,13 @@ Welcome to the colleague-portal wiki!
 
 
 Contents
+
  **Folder Structure**
     .github
     backend
     frontend
-    -infrastructure
+
+    -**infrastructure**
 **Key Files**
     .gitignore
     README.md
