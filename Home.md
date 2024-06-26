@@ -3,18 +3,17 @@ Welcome to the colleague-portal wiki!
 
 Contents
 
- **Folder Structure**
-    .github
-    backend
-    frontend
-
-    -**infrastructure**
+ **Folder Structure** 
+.github
+backend
+frontend
+**infrastructure**
 **Key Files**
-    .gitignore
-    README.md
-    SECURITY.md
-    package.json
-    stavir API.postman_collection.json
+.gitignore
+README.md
+SECURITY.md
+package.json
+stavir API.postman_collection.json
 
 This wiki serves as a guide to help you navigate through the repository and understand the purpose of each folder and file.
 
