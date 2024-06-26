@@ -1,23 +1,7 @@
 Welcome to the colleague-portal wiki!
 
-
-Contents
-
- **Folder Structure** 
-.github
-backend
-frontend
-**infrastructure**
-**Key Files**
-.gitignore
-README.md
-SECURITY.md
-package.json
-stavir API.postman_collection.json
-
 This wiki serves as a guide to help you navigate through the repository and understand the purpose of each folder and file.
 
-Folder Structure
 
 **.github**
 
@@ -25,7 +9,7 @@ This folder contains GitHub-specific configurations and workflows. It includes:
 
  **dependabot.yml**: Configuration file for Dependabot, a tool that helps keep your dependencies up to date.
 
-** backend**
+**backend**
 
 This folder contains the backend code for the Colleague Portal. It handles the server-side logic, APIs, and database interactions.
  Code related to the login functionality
@@ -160,7 +144,7 @@ Component that displays timesheet entries of reportees, enabling managers to mon
 ReporteeTimesheet.css: S
 tylesheet defining the visual appearance and layout for the ReporteeTimesheet component.
 
-** infrastructure**
+**infrastructure**
 
 This folder contains infrastructure-related code, including scripts for setting up and managing cloud resources.
 
@@ -180,7 +164,7 @@ This file provides an overview of the project, including how to set it up and us
 
 This file outlines the security policies and guidelines for the project. It includes information on how to report vulnerabilities and security best practices.
 
-** package.json**
+**package.json**
 
 This file contains metadata about the project and its dependencies. It is used by npm (Node Package Manager) to install and manage packages.
 
